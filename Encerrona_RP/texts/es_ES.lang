@@ -1,0 +1,22 @@
+﻿entity.encerrona:grift.name=Grift
+item.spawn_egg.entity.encerrona:grift.name=Generar Grift
+entity.encerrona:flood_infection.name=Forma de Infección
+item.spawn_egg.entity.encerrona:flood_infection.name=Generar Forma de Infección
+entity.encerrona:flood_combat.name=Forma de Combate
+item.spawn_egg.entity.encerrona:flood_combat.name=Generar Forma de Combate
+entity.encerrona:proto_gravemind.name=Proto-Gravemind
+item.spawn_egg.entity.encerrona:proto_gravemind.name=Generar Proto-Gravemind
+entity.encerrona:gravemind.name=Gravemind
+item.spawn_egg.entity.encerrona:gravemind.name=Generar Gravemind
+
+item.encerrona:grift_meat.name=Carne de Grift
+item.encerrona:didactium_ingot.name=Lingote de Didactium
+item.encerrona:didact_helmet.name=Casco del Didacta
+item.encerrona:didact_chestplate.name=Pechera del Didacta
+item.encerrona:didact_leggings.name=Pantalones del Didacta
+item.encerrona:didact_boots.name=Botas del Didacta
+
+tile.encerrona:forerunner_metal.name=Metal Forerunner
+tile.encerrona:forerunner_glow_blue.name=Luz Forerunner Azul
+tile.encerrona:forerunner_glow_orange.name=Luz Forerunner Naranja
+tile.encerrona:flood_biomass.name=Biomasa del Flood

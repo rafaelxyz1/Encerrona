@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "encerrona:grift",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["grift", "mob"] },
+      "minecraft:health": { "value": 12, "max": 12 },
+      "minecraft:collision_box": { "width": 0.9, "height": 0.8 },
+      "minecraft:movement": { "value": 0.22 },
+      "minecraft:navigation.walk": { "can_path_over_water": true },
+      "minecraft:movement.basic": {},
+      "minecraft:behavior.tempt": {
+        "priority": 1,
+        "speed_multiplier": 1.25,
+        "items": ["minecraft:cookie"]
+      },
+      "minecraft:behavior.random_stroll": { "priority": 3, "speed_multiplier": 0.8 },
+      "minecraft:loot": { "table": "loot_tables/entities/grift.json" }
+    }
+  }
+}

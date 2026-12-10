@@ -1,0 +1,23 @@
+﻿{
+  "format_version": "1.21.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "encerrona:proto_gravemind",
+      "is_spawnable": true,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["flood", "monster", "mob"] },
+      "minecraft:health": { "value": 180, "max": 180 },
+      "minecraft:collision_box": { "width": 2.0, "height": 2.4 },
+      "minecraft:movement": { "value": 0.0 },
+      "minecraft:knockback_resistance": { "value": 1.0 },
+      "minecraft:attack": { "damage": 10, "effect_name": "poison", "effect_duration": 6 },
+      "minecraft:behavior.melee_attack": { "priority": 1, "speed_multiplier": 1.0 },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "entity_types": [{ "filters": { "test": "is_family", "subject": "other", "value": "player" }, "max_dist": 20 }]
+      }
+    }
+  }
+}

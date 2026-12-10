@@ -1,0 +1,9 @@
+﻿{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": { "identifier": "encerrona:smelt_forerunner_core_ore" },
+    "tags": ["furnace", "blast_furnace"],
+    "input": "encerrona:forerunner_core_ore",
+    "output": "encerrona:forerunner_core_ingot"
+  }
+}

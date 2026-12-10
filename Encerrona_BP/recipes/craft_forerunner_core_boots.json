@@ -1,0 +1,12 @@
+﻿{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "encerrona:craft_forerunner_core_boots" },
+    "tags": ["crafting_table"],
+    "pattern": [ "X X", "X X" ],
+    "key": {
+      "X": { "item": "encerrona:forerunner_core_ingot" }
+    },
+    "result": { "item": "encerrona:forerunner_core_boots" }
+  }
+}

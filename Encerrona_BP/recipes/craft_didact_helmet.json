@@ -1,0 +1,12 @@
+﻿{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "encerrona:craft_didact_helmet" },
+    "tags": ["crafting_table"],
+    "pattern": [ "XXX", "X X" ],
+    "key": {
+      "X": { "item": "encerrona:didactium_ingot" }
+    },
+    "result": { "item": "encerrona:didact_helmet" }
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "encerrona:flood_infection",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/flood_infection" },
+      "geometry": { "default": "geometry.encerrona_mob" },
+      "render_controllers": ["controller.render.encerrona_mob"],
+      "spawn_egg": { "base_color": "#8FA832", "overlay_color": "#4B591A" }
+    }
+  }
+}

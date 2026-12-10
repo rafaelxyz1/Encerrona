@@ -1,0 +1,39 @@
+﻿{
+    "resource_pack_name":  "Encerrona RP",
+    "texture_name":  "atlas.terrain",
+    "texture_data":  {
+                         "encerrona_ferrite_ore":  {
+                                                       "textures":  "textures/blocks/ferrite_ore"
+                                                   },
+                         "encerrona_plasmium_ore":  {
+                                                        "textures":  "textures/blocks/plasmium_ore"
+                                                    },
+                         "encerrona_forerunner_glow_blue":  {
+                                                                "textures":  "textures/blocks/forerunner_glow_blue"
+                                                            },
+                         "encerrona_flood_biomass":  {
+                                                         "textures":  "textures/blocks/flood_biomass"
+                                                     },
+                         "encerrona_cobalt_ore":  {
+                                                      "textures":  "textures/blocks/cobalt_ore"
+                                                  },
+                         "encerrona_titanium_ore":  {
+                                                        "textures":  "textures/blocks/titanium_ore"
+                                                    },
+                         "encerrona_forerunner_metal":  {
+                                                            "textures":  "textures/blocks/forerunner_metal"
+                                                        },
+                         "encerrona_dark_aetherium_ore":  {
+                                                              "textures":  "textures/blocks/dark_aetherium_ore"
+                                                          },
+                         "encerrona_promethean_ore":  {
+                                                          "textures":  "textures/blocks/promethean_ore"
+                                                      },
+                         "encerrona_forerunner_glow_orange":  {
+                                                                  "textures":  "textures/blocks/forerunner_glow_orange"
+                                                              },
+                         "encerrona_forerunner_core_ore":  {
+                                                               "textures":  "textures/blocks/forerunner_core_ore"
+                                                           }
+                     }
+}

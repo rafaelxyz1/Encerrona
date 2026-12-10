@@ -1,0 +1,129 @@
+﻿{
+    "resource_pack_name":  "Encerrona RP",
+    "texture_name":  "atlas.items",
+    "texture_data":  {
+                         "encerrona_promethean_boots":  {
+                                                            "textures":  "textures/items/promethean_boots"
+                                                        },
+                         "encerrona_cobalt_chestplate":  {
+                                                             "textures":  "textures/items/cobalt_chestplate"
+                                                         },
+                         "encerrona_forerunner_core_chestplate":  {
+                                                                      "textures":  "textures/items/forerunner_core_chestplate"
+                                                                  },
+                         "encerrona_titanium_leggings":  {
+                                                             "textures":  "textures/items/titanium_leggings"
+                                                         },
+                         "encerrona_forerunner_core_leggings":  {
+                                                                    "textures":  "textures/items/forerunner_core_leggings"
+                                                                },
+                         "encerrona_dark_aetherium_boots":  {
+                                                                "textures":  "textures/items/dark_aetherium_boots"
+                                                            },
+                         "encerrona_promethean_leggings":  {
+                                                               "textures":  "textures/items/promethean_leggings"
+                                                           },
+                         "encerrona_dark_aetherium_leggings":  {
+                                                                   "textures":  "textures/items/dark_aetherium_leggings"
+                                                               },
+                         "encerrona_plasmium_boots":  {
+                                                          "textures":  "textures/items/plasmium_boots"
+                                                      },
+                         "encerrona_dark_aetherium_helmet":  {
+                                                                 "textures":  "textures/items/dark_aetherium_helmet"
+                                                             },
+                         "encerrona_forerunner_core_ingot":  {
+                                                                 "textures":  "textures/items/forerunner_core_ingot"
+                                                             },
+                         "encerrona_promethean_ingot":  {
+                                                            "textures":  "textures/items/promethean_ingot"
+                                                        },
+                         "encerrona_ferrite_helmet":  {
+                                                          "textures":  "textures/items/ferrite_helmet"
+                                                      },
+                         "encerrona_didactium_ingot":  {
+                                                           "textures":  "textures/items/didactium_ingot"
+                                                       },
+                         "encerrona_cobalt_boots":  {
+                                                        "textures":  "textures/items/cobalt_boots"
+                                                    },
+                         "encerrona_dark_aetherium_ingot":  {
+                                                                "textures":  "textures/items/dark_aetherium_ingot"
+                                                            },
+                         "encerrona_cobalt_leggings":  {
+                                                           "textures":  "textures/items/cobalt_leggings"
+                                                       },
+                         "encerrona_forerunner_core_boots":  {
+                                                                 "textures":  "textures/items/forerunner_core_boots"
+                                                             },
+                         "encerrona_titanium_ingot":  {
+                                                          "textures":  "textures/items/titanium_ingot"
+                                                      },
+                         "encerrona_dark_aetherium_chestplate":  {
+                                                                     "textures":  "textures/items/dark_aetherium_chestplate"
+                                                                 },
+                         "encerrona_ferrite_chestplate":  {
+                                                              "textures":  "textures/items/ferrite_chestplate"
+                                                          },
+                         "encerrona_ferrite_boots":  {
+                                                         "textures":  "textures/items/ferrite_boots"
+                                                     },
+                         "encerrona_forerunner_core_helmet":  {
+                                                                  "textures":  "textures/items/forerunner_core_helmet"
+                                                              },
+                         "encerrona_plasmium_ingot":  {
+                                                          "textures":  "textures/items/plasmium_ingot"
+                                                      },
+                         "encerrona_promethean_helmet":  {
+                                                             "textures":  "textures/items/promethean_helmet"
+                                                         },
+                         "encerrona_titanium_helmet":  {
+                                                           "textures":  "textures/items/titanium_helmet"
+                                                       },
+                         "encerrona_cobalt_helmet":  {
+                                                         "textures":  "textures/items/cobalt_helmet"
+                                                     },
+                         "encerrona_promethean_chestplate":  {
+                                                                 "textures":  "textures/items/promethean_chestplate"
+                                                             },
+                         "encerrona_grift_meat":  {
+                                                      "textures":  "textures/items/grift_meat"
+                                                  },
+                         "encerrona_cobalt_ingot":  {
+                                                        "textures":  "textures/items/cobalt_ingot"
+                                                    },
+                         "encerrona_ferrite_leggings":  {
+                                                            "textures":  "textures/items/ferrite_leggings"
+                                                        },
+                         "encerrona_plasmium_leggings":  {
+                                                             "textures":  "textures/items/plasmium_leggings"
+                                                         },
+                         "encerrona_didact_leggings":  {
+                                                           "textures":  "textures/items/didact_leggings"
+                                                       },
+                         "encerrona_titanium_boots":  {
+                                                          "textures":  "textures/items/titanium_boots"
+                                                      },
+                         "encerrona_didact_boots":  {
+                                                        "textures":  "textures/items/didact_boots"
+                                                    },
+                         "encerrona_didact_helmet":  {
+                                                         "textures":  "textures/items/didact_helmet"
+                                                     },
+                         "encerrona_plasmium_chestplate":  {
+                                                               "textures":  "textures/items/plasmium_chestplate"
+                                                           },
+                         "encerrona_ferrite_ingot":  {
+                                                         "textures":  "textures/items/ferrite_ingot"
+                                                     },
+                         "encerrona_plasmium_helmet":  {
+                                                           "textures":  "textures/items/plasmium_helmet"
+                                                       },
+                         "encerrona_didact_chestplate":  {
+                                                             "textures":  "textures/items/didact_chestplate"
+                                                         },
+                         "encerrona_titanium_chestplate":  {
+                                                               "textures":  "textures/items/titanium_chestplate"
+                                                           }
+                     }
+}

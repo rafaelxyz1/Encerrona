@@ -1,0 +1,13 @@
+﻿{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "encerrona:proto_gravemind",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/proto_gravemind" },
+      "geometry": { "default": "geometry.encerrona_mob" },
+      "render_controllers": ["controller.render.encerrona_mob"],
+      "spawn_egg": { "base_color": "#4E5D23", "overlay_color": "#1F260E" }
+    }
+  }
+}

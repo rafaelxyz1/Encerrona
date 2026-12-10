@@ -1,0 +1,51 @@
+﻿{
+    "encerrona:titanium_ore":  {
+                                   "textures":  "encerrona_titanium_ore",
+                                   "sound":  "stone"
+                               },
+    "encerrona:ferrite_ore":  {
+                                  "textures":  "encerrona_ferrite_ore",
+                                  "sound":  "stone"
+                              },
+    "encerrona:forerunner_core_ore":  {
+                                          "textures":  "encerrona_forerunner_core_ore",
+                                          "sound":  "stone"
+                                      },
+    "encerrona:promethean_ore":  {
+                                     "textures":  "encerrona_promethean_ore",
+                                     "sound":  "stone"
+                                 },
+    "encerrona:flood_biomass":  {
+                                    "textures":  "encerrona_flood_biomass",
+                                    "sound":  "stone"
+                                },
+    "encerrona:forerunner_glow_orange":  {
+                                             "textures":  "encerrona_forerunner_glow_orange",
+                                             "sound":  "stone"
+                                         },
+    "format_version":  [
+                           1,
+                           1,
+                           0
+                       ],
+    "encerrona:forerunner_glow_blue":  {
+                                           "textures":  "encerrona_forerunner_glow_blue",
+                                           "sound":  "stone"
+                                       },
+    "encerrona:forerunner_metal":  {
+                                       "textures":  "encerrona_forerunner_metal",
+                                       "sound":  "stone"
+                                   },
+    "encerrona:plasmium_ore":  {
+                                   "textures":  "encerrona_plasmium_ore",
+                                   "sound":  "stone"
+                               },
+    "encerrona:cobalt_ore":  {
+                                 "textures":  "encerrona_cobalt_ore",
+                                 "sound":  "stone"
+                             },
+    "encerrona:dark_aetherium_ore":  {
+                                         "textures":  "encerrona_dark_aetherium_ore",
+                                         "sound":  "stone"
+                                     }
+}

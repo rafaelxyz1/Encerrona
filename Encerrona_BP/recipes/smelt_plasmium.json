@@ -1,0 +1,9 @@
+﻿{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": { "identifier": "encerrona:smelt_plasmium_ore" },
+    "tags": ["furnace", "blast_furnace"],
+    "input": "encerrona:plasmium_ore",
+    "output": "encerrona:plasmium_ingot"
+  }
+}

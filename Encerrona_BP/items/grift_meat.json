@@ -1,0 +1,18 @@
+﻿{
+    "format_version":  "1.21.50",
+    "minecraft:item":  {
+                           "description":  {
+                                               "identifier":  "encerrona:grift_meat"
+                                           },
+                           "components":  {
+                                              "minecraft:food":  {
+                                                                     "nutrition":  4,
+                                                                     "saturation_modifier":  0.3
+                                                                 },
+                                              "minecraft:use_modifiers":  {
+                                                                              "use_duration":  1.6
+                                                                          },
+                                              "minecraft:icon":  "encerrona_grift_meat"
+                                          }
+                       }
+}
